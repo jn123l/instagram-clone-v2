@@ -1,0 +1,114 @@
+/* Typography */
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: "source-sans-pro", sans-serif;
+    font-weight: 400;
+    background: #EDEDED;
+    font-size: 13px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.bold {
+    font-weight: 700;
+}
+
+/* Layout */
+main {
+    width: 375px;
+    margin: 0 auto;
+}
+
+section {
+    background: #FFF;
+    margin-bottom: 25px;
+}
+
+section:last-child {
+    margin-bottom: 0;
+}
+
+header {
+    padding: 16px 16px 17.98px 15px;
+    margin-bottom: 2px;
+    background-color: #FFF;
+}
+
+.flex-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo {
+    width: 127px;
+    height: 33.02px;
+}
+
+.logo {
+    width: 127px;
+    height: 33.02px;
+}
+
+.space-between {
+    display: flex;
+    justify-content: space-between;
+}
+
+.profile-picture {
+   width: 34px;
+   height: 34px;
+   border-radius: 50%;
+}
+
+.poster-info {
+    display: flex;
+    padding: 10px 10px 0px 10px;
+}
+
+.text-info {
+    margin-left: 7px;
+}
+
+.name {
+    margin-top: 3px;
+    margin-bottom: 0;
+}
+
+.location {
+    margin-top: 3px;
+    font-size: 12px;
+}
+
+.post {
+    width: 375px;
+    height: 375px;
+}
+
+.interactive {
+    padding: 15px 19px 16px 10px;
+}
+
+.btn:hover {
+    transform: scale(1.2);
+}
+
+.btn-like {
+    width: 25px;
+    height: 25px;
+}
+
+.btn-comment {
+    width: 25px;
+    height: 25px;
+    margin: 0 13px;
+}
+
+.btn-share {
+    width: 25px;
+    height: 25px;
+}
+
+.likes, .comment {
+    margin: 12px 0 0 5px;
+}
